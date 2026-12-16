@@ -1,0 +1,15 @@
+{
+  "name": "Thermistance",
+  "version": "0.0.1",
+  "description": "Un programme orienté objet pour les thermistance",
+  "keywords": "thermistance, degres, celsius, kelvin",
+  "authors":
+  [
+    {
+      "name": "Eyrwann Terrasson",
+      "email": "eyrwann.t@gmail.com"
+    }
+  ],
+  "frameworks": "*",
+  "platforms": "*"
+}
